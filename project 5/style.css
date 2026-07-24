@@ -1,0 +1,89 @@
+.page1{
+.navbar{
+        background-color:rgb(95, 94, 94);
+;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    overflow: auto;
+}
+.navbar img{
+    padding-left: 60px;
+    float: left;
+}
+.navbar li {
+    text-decoration: none;
+    display:block;
+    padding: 10px;
+    font-style: oblique;
+    float: right;
+}
+.navbar li a{
+    color: white;
+    font-size: 20px;
+    font-style: oblique;
+}
+.cl{
+    clear: both;
+}
+.content{
+    text-align: center;
+}
+.content h1{
+    color: black;
+    font-size: 44px; 
+    margin-top: 60px;   
+}
+.span{
+    color: rgba(253, 186, 14, 1);
+}
+.content p{
+    color: black;
+    font-size: 22px;
+}
+.boxcontent{
+    margin-left: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 744px;
+    height: 264px;
+    gap: 15px;
+}
+.boxcontent input{
+    width: 336px;
+    height: 48px;
+}
+.boxcontent button{
+    background: rgba(253, 186, 14, 1);
+    width: 188px;
+    height: 48px;
+    border-radius: 7px;
+    color: white;
+    margin-left: 250px;
+    border-color: rgba(253, 186, 14, 1);
+    font-size: 18px;
+}
+}
+.content2{
+    float: right;
+    margin-right: 200px; ;
+}
+.img img{
+    float: left;
+    width: 486px;
+    height: 346px;
+}
+.cl2{
+    clear: both;
+}
+.fotter{
+    display: flex;
+    justify-content:space-between;
+    width: 50px;
+    height: 50px;
+    padding-bottom: 50px;
+    margin-top: 60px;
+    
+}
+.fotter img{
+    padding-inline: 80px;
+}
